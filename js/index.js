@@ -1,7 +1,7 @@
 {/* <script> */}
     // ---- Typing effect: name + rotating roles ----
     const titleText = "Avishek Karki";
-    const roles = ["Explorer", "Web Developer", "Singer", "Songwriter"];
+    const roles = ["Python Django Developer", "Aspiring AI/ML Enthusiast","DATA SCIENCE ENTHUSIAST"];
     let i = 0;
 
     function typeTitle(){
