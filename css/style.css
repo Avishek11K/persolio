@@ -549,7 +549,7 @@
 .pj-body small { opacity: .6; }
 .pj-body p { opacity: .8; line-height: 1.5; }
 .pj-body a { margin-top: auto; padding-top: 8px; color: inherit; font-weight: 600; text-decoration: none; }
-.pj-body a:hover { text-decoration: none; }
+/* .pj-body a:hover { text-decoration: none; } */
 .pj-next { margin-top: 24px; padding: 20px; text-align: center; border: 2px dashed rgba(128,128,128,.4); border-radius: 14px; }
 .pj-body a {
   margin-top: auto;
