@@ -551,3 +551,18 @@
 .pj-body a { margin-top: auto; padding-top: 8px; color: inherit; font-weight: 600; text-decoration: none; }
 .pj-body a:hover { text-decoration: underline; }
 .pj-next { margin-top: 24px; padding: 20px; text-align: center; border: 2px dashed rgba(128,128,128,.4); border-radius: 14px; }
+.pj-body a {
+  margin-top: auto;
+  align-self: flex-start;
+  padding: 9px 18px;
+  border: 1.5px solid currentColor;
+  border-radius: 99px;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform .15s, background .2s;
+}
+.pj-body a:hover { background: rgba(128,128,128,.18); transform: translateY(-2px); }
+.pj-body a:active { transform: scale(.95); }
+.pj-body a:focus-visible { outline: 3px solid #6366f1; outline-offset: 3px; }
