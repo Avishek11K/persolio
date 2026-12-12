@@ -255,11 +255,11 @@
     padding: 26px;
   }
 
-  .about-card img{
+    .about-card img{
     width: 100%;
+    height: auto;
+    aspect-ratio: auto;
     border-radius: 12px;
-    object-fit: cover;
-    aspect-ratio: 4/5;
     filter: grayscale(15%);
   }
 
