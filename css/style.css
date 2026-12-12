@@ -566,6 +566,6 @@
 .pj-body a:hover { background: rgba(128,128,128,.18); transform: translateY(-2px); }
 .pj-body a:active { transform: scale(.95); }
 .pj-body a:focus-visible { outline: 3px solid #6366f1; outline-offset: 3px; }
-
+/* for adjustments */
 .about-photo { height: auto; aspect-ratio: auto; }
 .about-photo img { display: block; width: 100%; height: auto; }
