@@ -606,3 +606,6 @@
   font-size: 20px; text-decoration: none; color: inherit;
 }
 .pj-body a.pj-gh:hover { background: rgba(128,128,128,.2); transform: translateY(-2px); }
+
+/* for different langauge showing */
+.pj-badge { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: #0c4b33; color: #fff; align-self: center; }
