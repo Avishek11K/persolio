@@ -609,3 +609,48 @@
 
 /* for different langauge showing */
 .pj-badge { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 99px; background: #0c4b33; color: #fff; align-self: center; }
+
+
+/* language and github logo responsiveness */
+
+/* force GitHub (left) + languages (right) on one row at every size */
+#work .pj-foot {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 14px;
+}
+
+#work .pj-body a.pj-gh {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+}
+
+#work .pj-tech {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  min-width: 0;
+  margin-left: auto;
+  font-size: 20px;
+}
+
+#work .pj-img-icon { width: 20px; height: 20px; flex: 0 0 auto; }
+
+/* phones: slightly smaller icons so 5 logos still fit beside GitHub */
+@media (max-width: 480px) {
+  #work .pj-grid { grid-template-columns: 1fr; }
+  #work .pj-body { padding: 16px; }
+  #work .pj-body a.pj-gh { width: 36px; height: 36px; font-size: 18px; }
+  #work .pj-tech { gap: 8px; font-size: 17px; }
+  #work .pj-img-icon { width: 17px; height: 17px; }
+}
+
+.pj-grid { grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); }
